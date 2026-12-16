@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+
+.odd {
+    background-color: #f08080;
+    font-family: Verdana, 'DejaVu Sans', sans-serif;
+}
+
+.bigger {
+    font-size: 24px;
+}
+
+#bluediv {
+    color: rgb(37, 158, 234);
+    font-size: 36px;
+}
+
+#greendiv {
+    background-color: hsl(120, 55%, 45%);
+    font-weight: bold;
+}
